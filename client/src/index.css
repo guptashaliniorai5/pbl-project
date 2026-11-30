@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Satoshi', sans-serif;
+    font-weight: 500;
+    color: #000000;
+    background-color: #ffffff;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Cabinet Grotesk', sans-serif;
+    letter-spacing: -0.05em;
+  }
+}
+
+@layer components {
+  .nb-border {
+    @apply border-2 border-black;
+  }
+
+  .nb-shadow-sm {
+    @apply shadow-[4px_4px_0px_0px_#000000];
+  }
+
+  .nb-shadow-md {
+    @apply shadow-[8px_8px_0px_0px_#000000];
+  }
+
+  .nb-shadow-lg {
+    @apply shadow-[12px_12px_0px_0px_#000000];
+  }
+
+  .nb-btn {
+    @apply bg-black text-white px-8 py-4 border-2 border-black rounded-xl shadow-[8px_8px_0px_0px_#000000] transition-all duration-200 ease-[cubic-bezier(0.175,0.885,0.32,1.275)] hover:translate-x-[4px] hover:translate-y-[4px] hover:shadow-[4px_4px_0px_0px_#000000] active:translate-x-[8px] active:translate-y-[8px] active:shadow-none;
+  }
+
+  .nb-dots {
+    background-image: radial-gradient(rgba(0, 0, 0, 0.1) 1.5px, transparent 1.5px);
+    background-size: 32px 32px;
+  }
+}
